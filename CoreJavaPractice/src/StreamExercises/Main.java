@@ -1,12 +1,20 @@
 package StreamExercises;
 
+import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
         Streams stream = new Streams();
+        Method[] streamMethods = stream.getClass().getMethods();
 
+        for (Method method : streamMethods) {
+            // .isSynthetic() checks if it's a compiler-generated method
+            if (!method.isSynthetic()) {
+                System.out.println(method.getName());
+            }
+        }
         stream.squaresOfN(10);
         System.out.println();
         stream.squareList();

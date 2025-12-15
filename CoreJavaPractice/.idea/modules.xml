@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/CoreJavaPractice.iml" filepath="$PROJECT_DIR$/CoreJavaPractice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Practice/Practice.iml" filepath="$PROJECT_DIR$/../Practice/Practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Revision2/Revision2.iml" filepath="$PROJECT_DIR$/../Revision2/Revision2.iml" />
     </modules>
   </component>
 </project>
